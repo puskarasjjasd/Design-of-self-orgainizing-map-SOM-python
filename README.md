@@ -1,0 +1,1 @@
+# Design-of-self-orgainizing-map-SOM-python
